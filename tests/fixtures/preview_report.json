@@ -1,0 +1,215 @@
+{
+ "date": "2026-12-11",
+ "stories": [
+  {
+   "id": "inflatie",
+   "period": "2026-10",
+   "value": 7.0,
+   "prev": 0.03939999999999966,
+   "yoy": null,
+   "eu": 4.0,
+   "gap": 3.0,
+   "rank": {
+    "place": 1,
+    "of": 27
+   },
+   "record": {
+    "dir": "max",
+    "since": null,
+    "start": "2020-11"
+   },
+   "age_days": 41,
+   "fresh": true,
+   "score": 6
+  },
+  {
+   "id": "somaj_tineri",
+   "period": "2026-10",
+   "value": 26.1,
+   "prev": 0.14700000000000202,
+   "yoy": null,
+   "eu": 15.8,
+   "gap": 10.3,
+   "rank": {
+    "place": 1,
+    "of": 27
+   },
+   "record": {
+    "dir": "max",
+    "since": null,
+    "start": "2020-11"
+   },
+   "age_days": 41,
+   "fresh": true,
+   "score": 6
+  },
+  {
+   "id": "preturi_locuinte",
+   "period": "2026-Q2",
+   "value": 12.1,
+   "prev": 0.21039999999999992,
+   "yoy": null,
+   "eu": 4.7,
+   "gap": 7.3999999999999995,
+   "rank": {
+    "place": 1,
+    "of": 27
+   },
+   "record": {
+    "dir": "max",
+    "since": null,
+    "start": "2020-Q3"
+   },
+   "age_days": 164,
+   "fresh": true,
+   "score": 6
+  },
+  {
+   "id": "deficit",
+   "period": "2026-Q2",
+   "value": -7.8,
+   "prev": -0.13569999999999993,
+   "yoy": null,
+   "eu": -3.2,
+   "gap": -4.6,
+   "rank": {
+    "place": 27,
+    "of": 27
+   },
+   "record": {
+    "dir": "min",
+    "since": null,
+    "start": "2020-Q3"
+   },
+   "age_days": 164,
+   "fresh": true,
+   "score": 6
+  },
+  {
+   "id": "pib",
+   "period": "2026-Q3",
+   "value": 0.4,
+   "prev": 0.007000000000000006,
+   "yoy": null,
+   "eu": 1.5,
+   "gap": -1.1,
+   "rank": {
+    "place": 19,
+    "of": 27
+   },
+   "record": {
+    "dir": "max",
+    "since": null,
+    "start": "2020-Q4"
+   },
+   "age_days": 72,
+   "fresh": true,
+   "score": 4
+  },
+  {
+   "id": "dae_ipotecar",
+   "period": "2026-10",
+   "value": 7.05,
+   "prev": 0.039699999999999847,
+   "yoy": null,
+   "eu": 3.4,
+   "gap": 3.65,
+   "rank": null,
+   "record": {
+    "dir": "max",
+    "since": null,
+    "start": "2020-11"
+   },
+   "age_days": 41,
+   "fresh": true,
+   "score": 4
+  },
+  {
+   "id": "somaj",
+   "period": "2026-10",
+   "value": 6.3,
+   "prev": 0.035499999999999865,
+   "yoy": null,
+   "eu": 6.2,
+   "gap": 0.09999999999999964,
+   "rank": {
+    "place": 13,
+    "of": 27
+   },
+   "record": {
+    "dir": "max",
+    "since": null,
+    "start": "2020-11"
+   },
+   "age_days": 41,
+   "fresh": true,
+   "score": 3
+  },
+  {
+   "id": "curent",
+   "period": "2026-S1",
+   "value": 0.2836,
+   "prev": 3.768752286864263,
+   "yoy": 7.832699619771866,
+   "eu": 0.2832,
+   "gap": 0.14124293785311437,
+   "rank": {
+    "place": 13,
+    "of": 27
+   },
+   "record": {
+    "dir": "max",
+    "since": null,
+    "start": "2020-S2"
+   },
+   "age_days": 164,
+   "fresh": true,
+   "score": 3
+  }
+ ],
+ "carried": 0,
+ "checked": [
+  {
+   "id": "inflatie",
+   "period": "2026-10",
+   "fresh": true
+  },
+  {
+   "id": "somaj",
+   "period": "2026-10",
+   "fresh": true
+  },
+  {
+   "id": "somaj_tineri",
+   "period": "2026-10",
+   "fresh": true
+  },
+  {
+   "id": "pib",
+   "period": "2026-Q3",
+   "fresh": true
+  },
+  {
+   "id": "preturi_locuinte",
+   "period": "2026-Q2",
+   "fresh": true
+  },
+  {
+   "id": "dae_ipotecar",
+   "period": "2026-10",
+   "fresh": true
+  },
+  {
+   "id": "deficit",
+   "period": "2026-Q2",
+   "fresh": true
+  },
+  {
+   "id": "curent",
+   "period": "2026-S1",
+   "fresh": true
+  }
+ ],
+ "failed": [],
+ "alerts": []
+}

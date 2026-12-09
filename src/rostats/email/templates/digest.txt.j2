@@ -1,0 +1,42 @@
+ROMÂNIA ÎN CIFRE - {{ d.date_human }}
+
+{% if d.alerts %}
+Surse degradate: {% for a in d.alerts %}{{ a.source }} ({{ a.streak }}x){% if not loop.last %}, {% endif %}{% endfor %}
+
+{% endif %}
+PE SCURT
+{% for line in d.tldr %}
+- {{ line }}
+{% endfor %}
+{% for section in d.sections %}
+
+{{ section.title | upper }}
+{% for c in section.cards %}
+
+{{ c.label }}: {{ c.value }} ({{ c.period }})
+{% for f in c.facts %}
+  {{ f.text }}
+{% endfor %}
+{% if c.context %}
+  {{ c.context.text }}
+{% for s in c.context.sources %}
+  [{{ loop.index }}] {{ s.url }}
+{% endfor %}
+{% endif %}
+  Sursa: {{ c.source }} {{ c.link }}
+{% endfor %}
+{% endfor %}
+{% if d.news %}
+
+DE CITIT
+{% for n in d.news %}
+- {{ n.title }}{% if n.source %} ({{ n.source }}){% endif %}
+
+  {{ n.url }}
+{% endfor %}
+{% endif %}
+
+--
+{% if d.carried %}Încă {{ d.carried }} statistici noi așteaptă ediția următoare.
+{% endif %}
+Cifrele vin direct din Eurostat și BCE. Generat automat de romania-stats-digest{% if d.link %}: {{ d.link }}{% endif %}

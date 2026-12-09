@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="supported-color-schemes" content="light dark">
+<title>{{ d.subject }}</title>
+<style>
+{{ css | safe }}
+</style>
+</head>
+<body class="body">
+<table role="presentation" class="outer" width="100%" cellpadding="0" cellspacing="0">
+<tr><td align="center" class="outer-cell">
+<table role="presentation" class="card" width="100%" cellpadding="0" cellspacing="0">
+
+<tr><td class="header">
+  <div class="eyebrow">România în cifre · statistici oficiale noi</div>
+  <div class="title">{{ d.date_human }}</div>
+</td></tr>
+
+{% if d.alerts %}
+<tr><td class="alert-cell"><div class="alert">
+  <strong>Surse degradate.</strong>
+  {% for a in d.alerts %}{{ a.source }} a eșuat de {{ a.streak }} ori la rând ({{ a.error }}){% if not loop.last %}; {% endif %}{% endfor %}.
+</div></td></tr>
+{% endif %}
+
+<tr><td class="tldr-cell"><div class="tldr">
+  <div class="tldr-title">Pe scurt</div>
+  <ul>{% for line in d.tldr %}<li>{{ line }}</li>{% endfor %}</ul>
+</div></td></tr>
+
+{% for section in d.sections %}
+<tr><td class="section">
+  <div class="section-title">{{ section.title }}</div>
+  {% for c in section.cards %}
+  <table role="presentation" class="item" width="100%" cellpadding="0" cellspacing="0"><tr><td class="item-cell">
+    <div class="item-title">{{ c.label }}</div>
+    <div class="rate">{{ c.value }} <span class="meta">· {{ c.period }}</span></div>
+    {% for f in c.facts %}<div class="meta {{ f.tone }}">{{ f.text }}</div>{% endfor %}
+    {% if c.context %}<div class="body-text">{{ c.context.text }}
+      {% for s in c.context.sources %}<a href="{{ s.url }}">[{{ loop.index }}]</a> {% endfor %}</div>{% endif %}
+    {% if c.note %}<div class="note">{{ c.note }}</div>{% endif %}
+    <div class="links"><a href="{{ c.link }}">{{ c.source }}</a></div>
+  </td></tr></table>
+  {% endfor %}
+</td></tr>
+{% endfor %}
+
+{% if d.news %}
+<tr><td class="section">
+  <div class="section-title">De citit</div>
+  {% for n in d.news %}
+  <div class="row"><div class="list-title"><a href="{{ n.url }}">{{ n.title }}</a></div>
+    <div class="list-meta">{% if n.source %}{{ n.source }}{% endif %}{% if n.date %}{% if n.source %} · {% endif %}{{ n.date }}{% endif %}</div>
+    {% if n.note %}<div class="body-text">{{ n.note }}</div>{% endif %}</div>
+  {% endfor %}
+</td></tr>
+{% endif %}
+
+<tr><td class="footer">
+  {% if d.carried %}Încă {{ d.carried }} statistici noi așteaptă ediția următoare.<br>{% endif %}
+  {% if d.failed %}Surse eșuate: {% for f in d.failed %}{{ f.source }} ({{ f.error }}){% if not loop.last %}; {% endif %}{% endfor %}.<br>{% endif %}
+  {% if not d.explained %}Contextul automat a lipsit; cifrele sunt complete.<br>{% endif %}
+  Cifrele vin direct din Eurostat și BCE și sunt doar perioade din ultimele luni. Contextul e găsit automat pe web; verifică la sursă.<br>
+  Generat automat de {% if d.link %}<a href="{{ d.link }}">romania-stats-digest</a>{% else %}romania-stats-digest{% endif %}.
+</td></tr>
+
+</table>
+</td></tr></table>
+</body>
+</html>
