@@ -1,0 +1,249 @@
+{
+ "subject": "România în cifre, 09.12: cost muncă +1,8% · prețuri locuințe +12,1% · gaz 0,0594 €/kWh",
+ "tldr": [
+  "România rămâne campioana inflației în UE: 7,0% în octombrie, cu 3 pp peste media europeană, trasă de servicii și carburanți.",
+  "Deficitul bugetar a atins -9,2% din PIB în T2, cel mai slab rezultat din UE; Consiliul Fiscal avertizează că nivelul e nesustenabil.",
+  "Autorizațiile pentru locuințe noi au scăzut la cel mai mic nivel din 2015, în timp ce prețurile caselor cresc cu 12,1% pe an."
+ ],
+ "report": {
+  "date": "2026-12-09",
+  "stories": [
+   {
+    "id": "cost_munca",
+    "period": "2026-Q2",
+    "value": 1.8,
+    "prev": -1.9999999999999998,
+    "yoy": null,
+    "eu": 3.1,
+    "gap": -1.3,
+    "rank": {
+     "place": 26,
+     "low": 1,
+     "of": 26
+    },
+    "record": {
+     "dir": "min",
+     "since": null,
+     "start": "2015-Q1"
+    },
+    "age_days": 162,
+    "fresh": true,
+    "score": 7
+   },
+   {
+    "id": "preturi_locuinte",
+    "period": "2026-Q2",
+    "value": 12.1,
+    "prev": 4.3,
+    "yoy": null,
+    "eu": 4.7,
+    "gap": 7.3999999999999995,
+    "rank": {
+     "place": 6,
+     "low": 20,
+     "of": 26
+    },
+    "record": {
+     "dir": "max",
+     "since": null,
+     "start": "2015-Q1"
+    },
+    "age_days": 162,
+    "fresh": true,
+    "score": 6
+   },
+   {
+    "id": "gaz",
+    "period": "2026-S1",
+    "value": 0.0594,
+    "prev": 4.946996466431108,
+    "yoy": 6.261180679785339,
+    "eu": 0.1103,
+    "gap": -46.146872166817765,
+    "rank": {
+     "place": 21,
+     "low": 3,
+     "of": 23
+    },
+    "record": {
+     "dir": "max",
+     "since": "2022-S2",
+     "start": "2015-S1"
+    },
+    "age_days": 162,
+    "fresh": true,
+    "score": 6
+   },
+   {
+    "id": "inflatie",
+    "period": "2026-10",
+    "value": 7.0,
+    "prev": 0.5,
+    "yoy": null,
+    "eu": 4.0,
+    "gap": 3.0,
+    "rank": {
+     "place": 1,
+     "low": 27,
+     "of": 27
+    },
+    "record": null,
+    "age_days": 39,
+    "fresh": true,
+    "score": 5
+   },
+   {
+    "id": "pib",
+    "period": "2026-Q3",
+    "value": 0.4,
+    "prev": 2.2,
+    "yoy": null,
+    "eu": 1.5,
+    "gap": -1.1,
+    "rank": {
+     "place": 25,
+     "low": 2,
+     "of": 27
+    },
+    "record": null,
+    "age_days": 70,
+    "fresh": true,
+    "score": 5
+   },
+   {
+    "id": "industrie",
+    "period": "2026-09",
+    "value": -6.3,
+    "prev": -3.8,
+    "yoy": null,
+    "eu": -0.8,
+    "gap": -5.5,
+    "rank": {
+     "place": 24,
+     "low": 3,
+     "of": 26
+    },
+    "record": null,
+    "age_days": 70,
+    "fresh": true,
+    "score": 5
+   },
+   {
+    "id": "autorizatii",
+    "period": "2026-10",
+    "value": 47.6,
+    "prev": -21.58154859967051,
+    "yoy": -33.23983169705469,
+    "eu": null,
+    "gap": null,
+    "rank": null,
+    "record": {
+     "dir": "min",
+     "since": null,
+     "start": "2015-01"
+    },
+    "age_days": 39,
+    "fresh": true,
+    "score": 5
+   },
+   {
+    "id": "deficit",
+    "period": "2026-Q2",
+    "value": -9.2,
+    "prev": -3.6999999999999993,
+    "yoy": null,
+    "eu": -3.5,
+    "gap": -5.699999999999999,
+    "rank": {
+     "place": 27,
+     "low": 1,
+     "of": 27
+    },
+    "record": null,
+    "age_days": 162,
+    "fresh": true,
+    "score": 5
+   }
+  ],
+  "carried": 7,
+  "checked": [
+   {
+    "id": "inflatie",
+    "period": "2026-10",
+    "fresh": true
+   },
+   {
+    "id": "somaj",
+    "period": "2026-10",
+    "fresh": true
+   },
+   {
+    "id": "somaj_tineri",
+    "period": "2026-09",
+    "fresh": true
+   },
+   {
+    "id": "cost_munca",
+    "period": "2026-Q2",
+    "fresh": true
+   },
+   {
+    "id": "pib",
+    "period": "2026-Q3",
+    "fresh": true
+   },
+   {
+    "id": "retail",
+    "period": "2026-10",
+    "fresh": true
+   },
+   {
+    "id": "industrie",
+    "period": "2026-09",
+    "fresh": true
+   },
+   {
+    "id": "turism",
+    "period": "2026-09",
+    "fresh": true
+   },
+   {
+    "id": "preturi_locuinte",
+    "period": "2026-Q2",
+    "fresh": true
+   },
+   {
+    "id": "autorizatii",
+    "period": "2026-10",
+    "fresh": true
+   },
+   {
+    "id": "dae_ipotecar",
+    "period": "2026-10",
+    "fresh": true
+   },
+   {
+    "id": "deficit",
+    "period": "2026-Q2",
+    "fresh": true
+   },
+   {
+    "id": "datorie",
+    "period": "2026-Q2",
+    "fresh": true
+   },
+   {
+    "id": "curent",
+    "period": "2026-S1",
+    "fresh": true
+   },
+   {
+    "id": "gaz",
+    "period": "2026-S1",
+    "fresh": true
+   }
+  ],
+  "failed": [],
+  "alerts": []
+ }
+}

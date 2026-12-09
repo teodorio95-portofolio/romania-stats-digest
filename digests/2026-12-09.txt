@@ -1,0 +1,98 @@
+ROMÂNIA ÎN CIFRE - Miercuri, 9 decembrie 2026
+
+PE SCURT
+- România rămâne campioana inflației în UE: 7,0% în octombrie, cu 3 pp peste media europeană, trasă de servicii și carburanți.
+- Deficitul bugetar a atins -9,2% din PIB în T2, cel mai slab rezultat din UE; Consiliul Fiscal avertizează că nivelul e nesustenabil.
+- Autorizațiile pentru locuințe noi au scăzut la cel mai mic nivel din 2015, în timp ce prețurile caselor cresc cu 12,1% pe an.
+
+PREȚURI
+
+Inflația anuală (IAPC): 7,0% (octombrie 2026)
+  Față de luna precedentă: +0,5 pp
+  UE27: 4,0%; România e cu 3,0 pp peste medie
+  Cea mai mare valoare din UE (27 de țări cu date)
+  România a rămas țara cu cea mai mare inflație din UE în octombrie, pe fondul scumpirii accentuate a serviciilor (peste 11% într-un an) și a carburanților; un consultant fiscal citat de presă a descris situația spunând că românii „merg la supermarket ca la muzeu”, din cauza prețurilor tot mai greu de suportat.
+  [1] https://financiarul.ro/economie/romania-a-avut-cea-mai-mare-inflatie-din-ue-in-octombrie-de-7-intr-un-an/
+  [2] https://www.digi24.ro/stiri/actualitate/romania-ramane-tara-cu-cea-mai-mare-inflatie-din-uniunea-europeana-consultant-fiscal-mergem-la-supermarket-ca-la-muzeu-3499027
+  Sursa: Eurostat (prc_hicp_minr) https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_minr/default/table?lang=en
+
+MUNCĂ
+
+Costul orar al muncii, față de anul trecut: +1,8% (T2 2026)
+  Față de trimestrul precedent: −2,0 pp
+  UE27: +3,1%; România e cu 1,3 pp sub medie
+  Cea mai mică valoare din UE (26 de țări cu date)
+  Cel mai mic nivel din seria disponibilă (din T1 2015)
+  Sursa: Eurostat (lc_lci_r2_q) https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table?lang=en
+
+ECONOMIE
+
+PIB real, față de același trimestru de anul trecut: +0,4% (T3 2026)
+  Față de trimestrul precedent: +2,2 pp
+  UE27: +1,5%; România e cu 1,1 pp sub medie
+  A 2-a cea mai mică valoare din UE (27 de țări cu date)
+  Potrivit INS, economia a accelerat brusc în trimestrul al treilea față de prima parte a anului, dar creșterea rămâne firavă; pe primele nouă luni economia este încă în urma anului trecut, analiștii atribuind stagnarea unei cereri interne afectate de majorările de taxe din acest an.
+  [1] https://www.wall-street.ro/articol/economie-and-finante/economia-romaniei-accelereaza-brusc-dar-ramane-pe-minus-dupa-noua-luni.html
+  Sursa: Eurostat (namq_10_gdp) https://ec.europa.eu/eurostat/databrowser/view/namq_10_gdp/default/table?lang=en
+
+Producția industrială, față de anul trecut: −6,3% (septembrie 2026)
+  Față de luna precedentă: −3,8 pp
+  UE27: −0,8%; România e cu 5,5 pp sub medie
+  A 3-a cea mai mică valoare din UE (26 de țări cu date)
+  INS a raportat încă o lună de declin pentru producția industrială, cu o scădere mai accentuată în industria prelucrătoare (fabrici) decât la nivelul întregii industrii; banca Erste a descris 2026 ca fiind al patrulea an consecutiv de contracție pentru acest sector.
+  [1] https://financiarul.ro/economie/industria-din-romania-a-produs-cu-6-1-mai-putin-in-septembrie-decat-acum-un-an/
+  [2] https://economedia.ro/?p=383422
+  Sursa: Eurostat (sts_inpr_m) https://ec.europa.eu/eurostat/databrowser/view/sts_inpr_m/default/table?lang=en
+
+LOCUINȚE ȘI CREDITE
+
+Prețurile locuințelor, față de anul trecut: +12,1% (T2 2026)
+  Față de trimestrul precedent: +4,3 pp
+  UE27: +4,7%; România e cu 7,4 pp peste medie
+  Locul 6 din 26 în UE (1 = cea mai mare valoare)
+  Cel mai mare nivel din seria disponibilă (din T1 2015)
+  Prețurile locuințelor din România au crescut cu 12,1% în trimestrul al doilea față de anul trecut, într-o piață unde cererea rămâne susținută în timp ce oferta de locuințe noi se restrânge, pe fondul scăderii continue a autorizațiilor de construire.
+  [1] https://economedia.ro/piata-imobiliara-din-europa-preturile-locuintelor-din-romania-au-crescut-cu-121.html
+  Sursa: Eurostat (prc_hpi_q) https://ec.europa.eu/eurostat/databrowser/view/prc_hpi_q/default/table?lang=en
+
+Autorizații de construire rezidențiale (suprafață, 2021 = 100): 47,6 (octombrie 2026)
+  Față de luna precedentă: −21,6%
+  Față de acum un an: −33,2%
+  Cel mai mic nivel din seria disponibilă (din ianuarie 2015)
+  Numărul autorizațiilor pentru clădiri rezidențiale a continuat să scadă pe tot parcursul anului 2026, pe fondul costurilor mari de construcție și al prudenței dezvoltatorilor, afectând oferta de locuințe noi în aproape toate regiunile țării, potrivit presei economice care citează date INS.
+  [1] https://newsweek.ro/economie/ritm-constructii-incetinire-autorizatii-rezidentiale-scadere-38-septembrie
+  Sursa: Eurostat (sts_cobp_m) https://ec.europa.eu/eurostat/databrowser/view/sts_cobp_m/default/table?lang=en
+
+FINANȚE PUBLICE
+
+Soldul bugetului general (% din PIB): −9,2% (T2 2026)
+  Față de trimestrul precedent: −3,7 pp
+  UE27: −3,5%; România e cu 5,7 pp sub medie
+  Cea mai mică valoare din UE (27 de țări cu date)
+  Cu ocazia rectificării bugetare, Consiliul Fiscal a avertizat că România nu mai poate perpetua deficite de ordinul a 9% din PIB și a cerut măsuri de creștere a colectării veniturilor, nu doar tăieri de cheltuieli, pentru a evita agravarea procedurii de deficit excesiv în care se află țara.
+  [1] https://www.digi24.ro/stiri/economie/finante-economie/consiliul-fiscal-despre-rectificarea-bugetara-romania-nu-poate-perpetua-deficite-de-9-din-pib-3524199
+  Sursa: Eurostat (gov_10q_ggnfa) https://ec.europa.eu/eurostat/databrowser/view/gov_10q_ggnfa/default/table?lang=en
+
+ENERGIE
+
+Prețul gazului pentru gospodării (cu taxe): 0,0594 €/kWh (semestrul 1 2026)
+  Față de semestrul precedent: +4,9%
+  Față de acum un an: +6,3%
+  UE27: 0,1103 €/kWh; România e cu 46,1% sub medie
+  A 3-a cea mai mică valoare din UE (23 de țări cu date)
+  Cel mai mare nivel din semestrul 2 2022 încoace
+  Sursa: Eurostat (nrg_pc_202) https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_202/default/table?lang=en
+
+DE CITIT
+- România a avut cea mai mare inflație din UE în octombrie, de 7% într-un an (Financiarul)
+  https://financiarul.ro/economie/romania-a-avut-cea-mai-mare-inflatie-din-ue-in-octombrie-de-7-intr-un-an/
+- România rămâne țara cu cea mai mare inflație din Uniunea Europeană (Digi24)
+  https://www.digi24.ro/stiri/actualitate/romania-ramane-tara-cu-cea-mai-mare-inflatie-din-uniunea-europeana-consultant-fiscal-mergem-la-supermarket-ca-la-muzeu-3499027
+- Consiliul Fiscal, despre rectificarea bugetară: „România nu poate perpetua deficite de 9% din PIB” (Digi24)
+  https://www.digi24.ro/stiri/economie/finante-economie/consiliul-fiscal-despre-rectificarea-bugetara-romania-nu-poate-perpetua-deficite-de-9-din-pib-3524199
+- Raport Erste: Al patrulea an consecutiv de scădere a producției în industria prelucrătoare (Economedia)
+  https://economedia.ro/?p=383422
+
+--
+Încă 7 statistici noi așteaptă ediția următoare.
+Cifrele vin direct din Eurostat și BCE. Generat automat de romania-stats-digest: https://github.com/teodorio95-portofolio/romania-stats-digest/tree/data/digests

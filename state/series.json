@@ -1,0 +1,106 @@
+{
+ "failures": {},
+ "latest": {
+  "autorizatii": {
+   "period": "2026-10",
+   "seen": "2026-12-09",
+   "value": 47.6
+  },
+  "cost_munca": {
+   "period": "2026-Q2",
+   "seen": "2026-12-09",
+   "value": 1.8
+  },
+  "curent": {
+   "period": "2026-S1",
+   "seen": "2026-12-09",
+   "value": 0.2836
+  },
+  "dae_ipotecar": {
+   "period": "2026-10",
+   "seen": "2026-12-09",
+   "value": 6.44
+  },
+  "datorie": {
+   "period": "2026-Q2",
+   "seen": "2026-12-09",
+   "value": 59.4
+  },
+  "deficit": {
+   "period": "2026-Q2",
+   "seen": "2026-12-09",
+   "value": -9.2
+  },
+  "gaz": {
+   "period": "2026-S1",
+   "seen": "2026-12-09",
+   "value": 0.0594
+  },
+  "industrie": {
+   "period": "2026-09",
+   "seen": "2026-12-09",
+   "value": -6.3
+  },
+  "inflatie": {
+   "period": "2026-10",
+   "seen": "2026-12-09",
+   "value": 7.0
+  },
+  "pib": {
+   "period": "2026-Q3",
+   "seen": "2026-12-09",
+   "value": 0.4
+  },
+  "preturi_locuinte": {
+   "period": "2026-Q2",
+   "seen": "2026-12-09",
+   "value": 12.1
+  },
+  "retail": {
+   "period": "2026-10",
+   "seen": "2026-12-09",
+   "value": 0.0
+  },
+  "somaj": {
+   "period": "2026-10",
+   "seen": "2026-12-09",
+   "value": 6.3
+  },
+  "somaj_tineri": {
+   "period": "2026-09",
+   "seen": "2026-12-09",
+   "value": 26.1
+  },
+  "turism": {
+   "period": "2026-09",
+   "seen": "2026-12-09",
+   "value": 3.65
+  }
+ },
+ "reported": {
+  "autorizatii": [
+   "2026-10"
+  ],
+  "cost_munca": [
+   "2026-Q2"
+  ],
+  "deficit": [
+   "2026-Q2"
+  ],
+  "gaz": [
+   "2026-S1"
+  ],
+  "industrie": [
+   "2026-09"
+  ],
+  "inflatie": [
+   "2026-10"
+  ],
+  "pib": [
+   "2026-Q3"
+  ],
+  "preturi_locuinte": [
+   "2026-Q2"
+  ]
+ }
+}
