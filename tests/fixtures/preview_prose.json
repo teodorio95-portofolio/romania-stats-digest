@@ -1,0 +1,14 @@
+{
+ "tldr": [
+  "Prețurile locuințelor au crescut cu 12,1% într-un an, de peste două ori și jumătate media UE.",
+  "Deficitul bugetar rămâne cel mai mare din UE, deși a scăzut față de 2024.",
+  "Inflația a coborât la 7,0%, dar România are în continuare cea mai mare inflație din UE."
+ ],
+ "why": {
+  "preturi_locuinte": {"text": "Exemplu de context: cererea de locuințe noi a rămas mare, iar oferta din București a scăzut, potrivit INS.", "sources": [{"title": "INS: Indicele prețurilor locuințelor", "url": "https://insse.ro/cms/ro/comunicate-de-presa-view"}]},
+  "inflatie": {"text": "Exemplu de context: majorarea TVA din august și scoaterea plafonului la energie țin inflația sus, spune BNR.", "sources": [{"title": "BNR: Raport asupra inflației", "url": "https://www.bnr.ro/"}]}
+ },
+ "news": [
+  {"title": "Exemplu de articol de citit", "url": "https://www.zf.ro/", "source": "ZF", "date": "2026-12-08", "note": "Analiză a datelor de mai sus."}
+ ]
+}
