@@ -3,7 +3,8 @@
  "stem": "2026-12-09",
  "subject": "România în cifre, 09.12: cost muncă +1,8% · prețuri locuințe +12,1% · gaz 0,0594 €/kWh",
  "attachments": [],
- "status": "pending",
- "attempts": 0,
- "last_error": null
+ "status": "sent",
+ "attempts": 1,
+ "last_error": null,
+ "sent_at": "2026-12-09T21:57:27+00:00"
 }
