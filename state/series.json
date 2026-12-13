@@ -3,77 +3,77 @@
  "latest": {
   "autorizatii": {
    "period": "2026-10",
-   "seen": "2026-12-09",
+   "seen": "2026-12-13",
    "value": 47.6
   },
   "cost_munca": {
    "period": "2026-Q2",
-   "seen": "2026-12-09",
+   "seen": "2026-12-13",
    "value": 1.8
   },
   "curent": {
    "period": "2026-S1",
-   "seen": "2026-12-09",
+   "seen": "2026-12-13",
    "value": 0.2836
   },
   "dae_ipotecar": {
    "period": "2026-10",
-   "seen": "2026-12-09",
+   "seen": "2026-12-13",
    "value": 6.44
   },
   "datorie": {
    "period": "2026-Q2",
-   "seen": "2026-12-09",
+   "seen": "2026-12-13",
    "value": 59.4
   },
   "deficit": {
    "period": "2026-Q2",
-   "seen": "2026-12-09",
+   "seen": "2026-12-13",
    "value": -9.2
   },
   "gaz": {
    "period": "2026-S1",
-   "seen": "2026-12-09",
+   "seen": "2026-12-13",
    "value": 0.0594
   },
   "industrie": {
    "period": "2026-09",
-   "seen": "2026-12-09",
+   "seen": "2026-12-13",
    "value": -6.3
   },
   "inflatie": {
    "period": "2026-10",
-   "seen": "2026-12-09",
+   "seen": "2026-12-13",
    "value": 7.0
   },
   "pib": {
    "period": "2026-Q3",
-   "seen": "2026-12-09",
+   "seen": "2026-12-13",
    "value": 0.4
   },
   "preturi_locuinte": {
    "period": "2026-Q2",
-   "seen": "2026-12-09",
+   "seen": "2026-12-13",
    "value": 12.1
   },
   "retail": {
    "period": "2026-10",
-   "seen": "2026-12-09",
+   "seen": "2026-12-13",
    "value": 0.0
   },
   "somaj": {
    "period": "2026-10",
-   "seen": "2026-12-09",
+   "seen": "2026-12-13",
    "value": 6.3
   },
   "somaj_tineri": {
    "period": "2026-09",
-   "seen": "2026-12-09",
+   "seen": "2026-12-13",
    "value": 26.1
   },
   "turism": {
    "period": "2026-09",
-   "seen": "2026-12-09",
+   "seen": "2026-12-13",
    "value": 3.65
   }
  },
@@ -82,6 +82,15 @@
    "2026-10"
   ],
   "cost_munca": [
+   "2026-Q2"
+  ],
+  "curent": [
+   "2026-S1"
+  ],
+  "dae_ipotecar": [
+   "2026-10"
+  ],
+  "datorie": [
    "2026-Q2"
   ],
   "deficit": [
@@ -101,6 +110,18 @@
   ],
   "preturi_locuinte": [
    "2026-Q2"
+  ],
+  "retail": [
+   "2026-10"
+  ],
+  "somaj": [
+   "2026-10"
+  ],
+  "somaj_tineri": [
+   "2026-09"
+  ],
+  "turism": [
+   "2026-09"
   ]
  }
 }

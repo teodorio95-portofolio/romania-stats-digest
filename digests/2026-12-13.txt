@@ -1,0 +1,61 @@
+ROMÂNIA ÎN CIFRE - Duminică, 13 decembrie 2026
+
+PE SCURT
+- Șomajul tinerilor sub 25 de ani: 26,1% în septembrie 2026 (UE27: 15,8%).
+- Rata șomajului: 6,3% în octombrie 2026 (UE27: 6,2%).
+- Vânzările cu amănuntul (volum), față de anul trecut: 0,0% în octombrie 2026 (UE27: +0,7%).
+
+MUNCĂ
+
+Șomajul tinerilor sub 25 de ani: 26,1% (septembrie 2026)
+  Față de luna precedentă: 0,0 pp
+  UE27: 15,8%; România e cu 10,3 pp peste medie
+  Cea mai mare valoare din UE (27 de țări cu date)
+  Sursa: Eurostat (une_rt_m) https://ec.europa.eu/eurostat/databrowser/view/une_rt_m/default/table?lang=en
+
+Rata șomajului: 6,3% (octombrie 2026)
+  Față de luna precedentă: −0,2 pp
+  UE27: 6,2%; România e cu 0,1 pp peste medie
+  Locul 14 din 26 în UE (1 = cea mai mare valoare)
+  Sursa: Eurostat (une_rt_m) https://ec.europa.eu/eurostat/databrowser/view/une_rt_m/default/table?lang=en
+
+ECONOMIE
+
+Vânzările cu amănuntul (volum), față de anul trecut: 0,0% (octombrie 2026)
+  Față de luna precedentă: +2,5 pp
+  UE27: +0,7%; România e cu 0,7 pp sub medie
+  A 5-a cea mai mică valoare din UE (26 de țări cu date)
+  Sursa: Eurostat (sts_trtu_m) https://ec.europa.eu/eurostat/databrowser/view/sts_trtu_m/default/table?lang=en
+
+Înnoptări în cazare turistică, față de anul trecut: +3,6% (septembrie 2026)
+  Față de luna precedentă: −6,6 pp
+  UE27: +2,5%; România e cu 1,1 pp peste medie
+  Locul 11 din 27 în UE (1 = cea mai mare valoare)
+  Sursa: Eurostat (tour_occ_nim) https://ec.europa.eu/eurostat/databrowser/view/tour_occ_nim/default/table?lang=en
+
+LOCUINȚE ȘI CREDITE
+
+Costul total (DAE) al creditelor noi pentru locuințe în lei: 6,44% (octombrie 2026)
+  Față de luna precedentă: +0,09 pp
+  zona euro (EUR): 4,01%; România e cu 2,43 pp peste medie
+  Sursa: BCE (MIR) https://data.ecb.europa.eu/data/datasets/MIR/MIR.M.RO.B.A2C.A.C.A.2250.RON.N
+
+FINANȚE PUBLICE
+
+Datoria publică (% din PIB): 59,4% (T2 2026)
+  Față de trimestrul precedent: −0,3 pp
+  UE27: 82,9%; România e cu 23,5 pp sub medie
+  Locul 14 din 27 în UE (1 = cea mai mare valoare)
+  Sursa: Eurostat (gov_10q_ggdebt) https://ec.europa.eu/eurostat/databrowser/view/gov_10q_ggdebt/default/table?lang=en
+
+ENERGIE
+
+Prețul curentului pentru gospodării (cu taxe): 0,2836 €/kWh (semestrul 1 2026)
+  Față de semestrul precedent: −2,0%
+  Față de acum un an: +47,9%
+  UE27: 0,2832 €/kWh; România e cu 0,1% peste medie
+  Locul 9 din 27 în UE (1 = cea mai mare valoare)
+  Sursa: Eurostat (nrg_pc_204) https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_204/default/table?lang=en
+
+--
+Cifrele vin direct din Eurostat și BCE. Generat automat de romania-stats-digest: https://github.com/teodorio95-portofolio/romania-stats-digest/tree/data/digests
