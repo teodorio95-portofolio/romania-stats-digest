@@ -16,8 +16,7 @@ on:
         type: boolean
         default: false
 
-permissions:
-  contents: write
+permissions: {}
 
 concurrency:
   group: digest
@@ -30,8 +29,13 @@ jobs:
   digest:
     runs-on: ubuntu-latest
     timeout-minutes: 20
+    environment: prod # Configure deployment access for the main branch only.
+    permissions:
+      contents: write # Publish state, digests and outbox updates to the data branch.
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
 
       - name: Check out the data branch into out/ (created on the first run)
         run: |
@@ -41,11 +45,14 @@ jobs:
             git worktree add --orphan -b data out
             echo "::notice::created the data branch"
           fi
-          echo "TODAY=$(date -u +%F)" >> "$GITHUB_ENV"
-          echo "STEM=$(date -u +%F)" >> "$GITHUB_ENV"
-          echo "LINK=https://github.com/$GITHUB_REPOSITORY/tree/data/digests" >> "$GITHUB_ENV"
+          today=$(date -u +%F)
+          {
+            echo "TODAY=$today"
+            echo "STEM=$today"
+            echo "LINK=https://github.com/$GITHUB_REPOSITORY/tree/data/digests"
+          } >> "$GITHUB_ENV"
 
-      - uses: astral-sh/setup-uv@v10.2.0
+      - uses: astral-sh/setup-uv@c18668ad3cf93ea998bef934396af7bb5c839dc7 # v10.2.0
         with:
           enable-cache: true
 
@@ -56,8 +63,9 @@ jobs:
         env:
           MAIL_USERNAME: ${{ secrets.MAIL_USERNAME }}
           MAIL_PASSWORD: ${{ secrets.MAIL_PASSWORD }}
+          GH_TOKEN: ${{ github.token }}
         run: |
-          uv run rostats send --root out || echo "::warning::a pending email failed again; it stays in the outbox"
+          env -u GH_TOKEN uv run rostats send --root out || echo "::warning::a pending email failed again; it stays in the outbox"
           scripts/commit-data.sh "outbox: retry $TODAY"
 
       - name: Collect
@@ -104,6 +112,8 @@ jobs:
       # State, digest and the pending outbox entry are committed BEFORE sending,
       # so a failed send is retried by the next run instead of being lost.
       - name: Commit state and digest
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           scripts/commit-data.sh "digest: $STEM"
 
@@ -117,6 +127,8 @@ jobs:
 
       - name: Commit delivery status
         if: always() && steps.send.outcome != 'skipped' && steps.send.outcome != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           scripts/commit-data.sh "outbox: $STEM"
 

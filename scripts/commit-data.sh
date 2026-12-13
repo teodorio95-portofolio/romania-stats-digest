@@ -11,5 +11,12 @@ fi
 git -c user.name="github-actions[bot]" \
     -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
     commit -q -m "$1"
-git push -q origin HEAD:data
+# Supply credentials to this command only. Local runs use their normal Git authentication.
+if [ -n "${GH_TOKEN:-}" ]; then
+  auth=$(printf 'x-access-token:%s' "$GH_TOKEN" | base64 | tr -d '\n')
+  GIT_AUTH_HEADER="AUTHORIZATION: basic $auth" \
+    git --config-env=http.https://github.com/.extraheader=GIT_AUTH_HEADER push -q origin HEAD:data
+else
+  git push -q origin HEAD:data
+fi
 echo "data: pushed '$1'"
