@@ -1,0 +1,50 @@
+ROMÂNIA ÎN CIFRE - Vineri, 18 decembrie 2026
+
+PE SCURT
+- Inflația a scăzut ușor la 6,7% în noiembrie, dar România rămâne pe primul loc în UE la scumpiri, cu 3 pp peste media europeană.
+- Industria a produs cu 6,4% mai puțin decât acum un an în octombrie — al treilea cel mai slab rezultat din UE, al patrulea an consecutiv de declin.
+- Costul orar al muncii a urcat 4,7% în T3, peste media UE, deși productivitatea nu ține pasul, iar inflația erodează salariile reale.
+
+PREȚURI
+
+Inflația anuală (IAPC): 6,7% (noiembrie 2026)
+  Față de luna precedentă: −0,3 pp
+  UE27: 3,7%; România e cu 3,0 pp peste medie
+  Cea mai mare valoare din UE (27 de țări cu date)
+  Scăderea la 6,7% a fost determinată de ieftinirea carburanților (benzina −6,53%, motorina −2,26% față de octombrie) și a energiei termice, în timp ce serviciile au continuat să se scumpească puternic, chiriile fiind cu aproape 38% mai mari decât acum un an; BNR estimează că inflația va mai urca spre 7,4% până la finalul lui 2026, înainte să coboare treptat spre 3,7% în decembrie 2027.
+  [1] https://spotmedia.ro/en/news/business/inflation-eased-to-6-7-in-november-fuel-prices-dropped-but-rents-are-nearly-38-higher-than-a-year-ago
+  Sursa: Eurostat (prc_hicp_minr) https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_minr/default/table?lang=en
+
+MUNCĂ
+
+Costul orar al muncii, față de anul trecut: +4,7% (T3 2026)
+  Față de trimestrul precedent: +2,9 pp
+  UE27: +3,6%; România e cu 1,1 pp peste medie
+  Locul 13 din 26 în UE (1 = cea mai mare valoare)
+  Creșterea de 4,7% vine după ani de majorări salariale peste ritmul productivității, inclusiv un surplus rămas din perioada electorală 2021-2026 care nu a fost încă absorbit; ajustat cu inflația de aproape 7% din T3, puterea de cumpărare a salariilor reale a scăzut cu 2,2%, în timp ce economia s-a contractat ușor pe primele nouă luni.
+  [1] https://financialintelligence.ro/costul-fortei-de-munca-crestere-anuala-de-aproape-5-in-t3-2026/
+  Sursa: Eurostat (lc_lci_r2_q) https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table?lang=en
+
+ECONOMIE
+
+Producția industrială, față de anul trecut: −6,4% (octombrie 2026)
+  Față de luna precedentă: −0,4 pp
+  UE27: +0,5%; România e cu 6,9 pp sub medie
+  A 3-a cea mai mică valoare din UE (27 de țări cu date)
+  Declinul de 6,4% confirmă al patrulea an consecutiv de contracție a industriei prelucrătoare, pe fondul scăderii comenzilor noi (inclusiv la export) și al costurilor mari cu energia, potrivit unui raport Erste; în aceeași lună producția a crescut cu 0,5% în UE, iar România a avut a treia cea mai slabă performanță, după Luxemburg, cu scăderi în toate cele trei ramuri industriale (prelucrătoare, en…
+  [1] https://economedia.ro/?p=383422
+  [2] https://financiarul.ro/economie/industria-din-romania-a-produs-in-octombrie-cu-6-4-mai-putin-decat-acum-un-an-iar-in-ue-productia-a-crescut/
+  Sursa: Eurostat (sts_inpr_m) https://ec.europa.eu/eurostat/databrowser/view/sts_inpr_m/default/table?lang=en
+
+DE CITIT
+- Inflation eased to 6.7% in November. Fuel prices dropped, but rents are nearly 38% higher than a year ago (Spotmedia)
+  https://spotmedia.ro/en/news/business/inflation-eased-to-6-7-in-november-fuel-prices-dropped-but-rents-are-nearly-38-higher-than-a-year-ago
+- Raport Erste: Al patrulea an consecutiv de scădere a producției în industria prelucrătoare (Economedia)
+  https://economedia.ro/?p=383422
+- Industria din România a produs în octombrie cu 6,4% mai puțin decât acum un an, iar în UE producția a crescut (Financiarul)
+  https://financiarul.ro/economie/industria-din-romania-a-produs-in-octombrie-cu-6-4-mai-putin-decat-acum-un-an-iar-in-ue-productia-a-crescut/
+- Costul forței de muncă, creștere anuală de aproape 5% în T3 2026 (Financial Intelligence)
+  https://financialintelligence.ro/costul-fortei-de-munca-crestere-anuala-de-aproape-5-in-t3-2026/
+
+--
+Cifrele vin direct din Eurostat și BCE. Generat automat de romania-stats-digest: https://github.com/teodorio95-portofolio/romania-stats-digest/tree/data/digests

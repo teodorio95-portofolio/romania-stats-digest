@@ -1,0 +1,147 @@
+{
+ "subject": "România în cifre, 18.12: inflație 6,7% · industrie −6,4% · cost muncă +4,7%",
+ "tldr": [
+  "Inflația a scăzut ușor la 6,7% în noiembrie, dar România rămâne pe primul loc în UE la scumpiri, cu 3 pp peste media europeană.",
+  "Industria a produs cu 6,4% mai puțin decât acum un an în octombrie — al treilea cel mai slab rezultat din UE, al patrulea an consecutiv de declin.",
+  "Costul orar al muncii a urcat 4,7% în T3, peste media UE, deși productivitatea nu ține pasul, iar inflația erodează salariile reale."
+ ],
+ "report": {
+  "date": "2026-12-18",
+  "stories": [
+   {
+    "id": "inflatie",
+    "period": "2026-11",
+    "value": 6.7,
+    "prev": -0.2999999999999998,
+    "yoy": null,
+    "eu": 3.7,
+    "gap": 3.0,
+    "rank": {
+     "place": 1,
+     "low": 27,
+     "of": 27
+    },
+    "record": null,
+    "age_days": 18,
+    "fresh": true,
+    "score": 3
+   },
+   {
+    "id": "industrie",
+    "period": "2026-10",
+    "value": -6.4,
+    "prev": -0.40000000000000036,
+    "yoy": null,
+    "eu": 0.5,
+    "gap": -6.9,
+    "rank": {
+     "place": 25,
+     "low": 3,
+     "of": 27
+    },
+    "record": null,
+    "age_days": 48,
+    "fresh": true,
+    "score": 3
+   },
+   {
+    "id": "cost_munca",
+    "period": "2026-Q3",
+    "value": 4.7,
+    "prev": 2.9000000000000004,
+    "yoy": null,
+    "eu": 3.6,
+    "gap": 1.1,
+    "rank": {
+     "place": 13,
+     "low": 14,
+     "of": 26
+    },
+    "record": null,
+    "age_days": 79,
+    "fresh": true,
+    "score": 2
+   }
+  ],
+  "carried": 0,
+  "checked": [
+   {
+    "id": "inflatie",
+    "period": "2026-11",
+    "fresh": true
+   },
+   {
+    "id": "somaj",
+    "period": "2026-10",
+    "fresh": false
+   },
+   {
+    "id": "somaj_tineri",
+    "period": "2026-09",
+    "fresh": false
+   },
+   {
+    "id": "cost_munca",
+    "period": "2026-Q3",
+    "fresh": true
+   },
+   {
+    "id": "pib",
+    "period": "2026-Q3",
+    "fresh": false
+   },
+   {
+    "id": "retail",
+    "period": "2026-10",
+    "fresh": false
+   },
+   {
+    "id": "industrie",
+    "period": "2026-10",
+    "fresh": true
+   },
+   {
+    "id": "turism",
+    "period": "2026-09",
+    "fresh": false
+   },
+   {
+    "id": "preturi_locuinte",
+    "period": "2026-Q2",
+    "fresh": false
+   },
+   {
+    "id": "autorizatii",
+    "period": "2026-10",
+    "fresh": false
+   },
+   {
+    "id": "dae_ipotecar",
+    "period": "2026-10",
+    "fresh": false
+   },
+   {
+    "id": "deficit",
+    "period": "2026-Q2",
+    "fresh": false
+   },
+   {
+    "id": "datorie",
+    "period": "2026-Q2",
+    "fresh": false
+   },
+   {
+    "id": "curent",
+    "period": "2026-S1",
+    "fresh": false
+   },
+   {
+    "id": "gaz",
+    "period": "2026-S1",
+    "fresh": false
+   }
+  ],
+  "failed": [],
+  "alerts": []
+ }
+}
